@@ -1,0 +1,49 @@
+Supplier_ID,Supplier_Name,Country,Region,Battery_Component,Certification,Quality_Rating,Preferred_Supplier
+SUP_001,Supplier 01,Guyana,Americas,Lithium Carbonate,ISO 14001,4.8,Yes
+SUP_002,Supplier 02,Guatemala,Americas,Lithium Carbonate,IATF 16949,4.1,No
+SUP_003,Supplier 03,Zambia,Europe,Lithium Carbonate,ISO 14001,5.0,Yes
+SUP_004,Supplier 04,Dominican Republic,Americas,Lithium Carbonate,IATF 16949,3.8,No
+SUP_005,Supplier 05,Botswana,Americas,Lithium Carbonate,ISO 14001,4.0,No
+SUP_006,Supplier 06,Rwanda,Americas,Lithium Carbonate,IATF 16949,5.0,Yes
+SUP_007,Supplier 07,South Africa,Africa,Lithium Carbonate,ISO 14001,4.5,Yes
+SUP_008,Supplier 08,Nigeria,Africa,Lithium Carbonate,IATF 16949,3.9,No
+SUP_009,Supplier 09,Vietnam,Asia,Lithium Carbonate,IATF 16949,4.4,No
+SUP_010,Supplier 10,Côte d'Ivoire,Americas,Lithium Carbonate,ISO 9001,4.3,No
+SUP_011,Supplier 11,Nigeria,Africa,Graphite,IATF 16949,4.9,Yes
+SUP_012,Supplier 12,Zimbabwe,Africa,Graphite,ISO 14001,4.6,Yes
+SUP_013,Supplier 13,Zimbabwe,Africa,Lithium Carbonate,ISO 9001,4.0,No
+SUP_014,Supplier 14,Nigeria,Africa,Lithium Carbonate,ISO 9001,3.8,No
+SUP_015,Supplier 15,Vietnam,Asia,Lithium Carbonate,ISO 9001,4.6,Yes
+SUP_016,Supplier 16,Nigeria,Africa,Graphite,IATF 16949,4.6,Yes
+SUP_017,Supplier 17,Rwanda,Asia,Lithium Carbonate,ISO 14001,4.6,Yes
+SUP_018,Supplier 18,Tanzania,Africa,Lithium Carbonate,ISO 9001,4.7,Yes
+SUP_019,Supplier 19,Vietnam,Asia,Lithium Carbonate,IATF 16949,4.8,Yes
+SUP_020,Supplier 20,Côte d'Ivoire,Africa,Lithium Carbonate,ISO 9001,4.6,Yes
+SUP_021,Supplier 21,Rwanda,Asia,Lithium Carbonate,IATF 16949,3.8,No
+SUP_022,Supplier 22,Vietnam,Asia,Lithium Carbonate,ISO 9001,5.0,Yes
+SUP_023,Supplier 23,Nigeria,Africa,Cobalt,IATF 16949,4.0,No
+SUP_024,Supplier 24,Guyana,Americas,Lithium Carbonate,ISO 9001,4.8,Yes
+SUP_025,Supplier 25,Zambia,Asia,Lithium Carbonate,ISO 14001,4.3,No
+SUP_026,Supplier 26,Namibia,Americas,Cobalt,IATF 16949,5.0,Yes
+SUP_027,Supplier 27,South Africa,Africa,Lithium Carbonate,ISO 9001,4.8,Yes
+SUP_028,Supplier 28,Tanzania,Africa,Cobalt,IATF 16949,4.4,No
+SUP_029,Supplier 29,Tanzania,Africa,Lithium Carbonate,ISO 9001,3.8,No
+SUP_030,Supplier 30,Nigeria,Africa,Lithium Carbonate,ISO 14001,4.2,No
+SUP_031,Supplier 31,Nigeria,Africa,Cobalt,ISO 14001,4.2,No
+SUP_032,Supplier 32,Vietnam,Asia,Lithium Carbonate,ISO 14001,4.8,Yes
+SUP_033,Supplier 33,Nigeria,Africa,Cobalt,ISO 14001,3.9,No
+SUP_034,Supplier 34,Haiti,Americas,Nickel,ISO 14001,4.4,No
+SUP_035,Supplier 35,Haiti,Americas,Lithium Carbonate,IATF 16949,4.2,No
+SUP_036,Supplier 36,Guyana,Americas,Lithium Carbonate,ISO 9001,3.9,No
+SUP_037,Supplier 37,Rwanda,Americas,Lithium Carbonate,ISO 14001,4.8,Yes
+SUP_038,Supplier 38,Haiti,Americas,Cobalt,ISO 9001,4.0,No
+SUP_039,Supplier 39,South Africa,Africa,Lithium Carbonate,IATF 16949,4.1,No
+SUP_040,Supplier 40,Ethiopia,Asia,Lithium Carbonate,ISO 9001,4.8,Yes
+SUP_041,Supplier 41,Ethiopia,Europe,Nickel,ISO 14001,4.3,No
+SUP_042,Supplier 42,Vietnam,Asia,Lithium Carbonate,ISO 14001,4.8,Yes
+SUP_043,Supplier 43,Ethiopia,Asia,Graphite,IATF 16949,5.0,Yes
+SUP_044,Supplier 44,Vietnam,Asia,Lithium Carbonate,IATF 16949,4.7,Yes
+SUP_045,Supplier 45,Côte d'Ivoire,Americas,Lithium Carbonate,ISO 9001,4.6,Yes
+SUP_046,Supplier 46,Ethiopia,Americas,Lithium Carbonate,ISO 9001,4.7,Yes
+SUP_047,Supplier 47,Haiti,Americas,Nickel,ISO 14001,4.9,Yes
+SUP_048,Supplier 48,Guyana,Americas,Graphite,ISO 14001,3.9,No

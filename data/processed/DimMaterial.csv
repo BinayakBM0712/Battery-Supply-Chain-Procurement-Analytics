@@ -1,0 +1,7 @@
+Material_ID,Material_Name,Category,Unit,Safety_Stock,Lead_Time,MOQ
+MAT_001,Lithium Carbonate,Cathode,MT,500,30,50
+MAT_002,Nickel,Cathode,MT,1000,45,100
+MAT_003,Cobalt,Cathode,MT,200,60,20
+MAT_004,Graphite,Anode,MT,1200,25,80
+MAT_005,Copper Foil,Anode,SqM,50000,20,5000
+MAT_006,Electrolyte,Cell Component,Liters,10000,15,1000

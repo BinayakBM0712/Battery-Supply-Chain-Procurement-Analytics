@@ -1,0 +1,15 @@
+Power BI Binary File Placeholder.
+
+To build the dashboard:
+1. Open Power BI Desktop.
+2. Select "Get Data" -> "Text/CSV" and import all tables from the 'data/processed/' directory:
+   - DimSupplier.csv
+   - DimMaterial.csv
+   - DimWarehouse.csv
+   - DimCalendar.csv
+   - Fact_Procurement.csv
+   - Fact_Inventory.csv
+3. Establish the Star Schema relationships in the Model View as specified in 'images/star_schema.png'.
+4. Add the DAX measures from 'dashboard/dax_measures.md'.
+5. Design the 5 pages using the layout guide in 'dashboard/dashboard_design.md' and the Matplotlib visuals in 'images/dashboard_mockups/' as design references.
+6. Save the final file as 'procurement_analytics.pbix' in this root folder.

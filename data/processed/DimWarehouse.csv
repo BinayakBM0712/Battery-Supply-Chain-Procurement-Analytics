@@ -1,0 +1,6 @@
+Warehouse_ID,Warehouse_Name,Region
+WH_001,WH-South,South (Bengaluru)
+WH_002,WH-West,West (Pune)
+WH_003,WH-North,North (Delhi)
+WH_004,WH-East,East (Kolkata)
+WH_005,WH-Central,Central (Nagpur)
